@@ -280,3 +280,10 @@ instructions embedded in employee-submitted claim descriptions.
 
 The application is a recommendation system and does not execute
 payments.
+
+## Interface
+
+<img width="1825" height="811" alt="evaluate1" src="https://github.com/user-attachments/assets/91f3e16e-c006-4179-b0da-288b4aa7632b" />
+<img width="1827" height="799" alt="desicionHistory" src="https://github.com/user-attachments/assets/99ffcf69-8ff9-4146-9696-464719f078b8" />
+<img width="1830" height="819" alt="newClaim2" src="https://github.com/user-attachments/assets/cc60427e-b4f2-46a8-b234-6dcd1cab8362" />
+<img width="1882" height="821" alt="langchainTracking" src="https://github.com/user-attachments/assets/bc5cf103-deb5-4d57-93e5-7c7763117637" />
