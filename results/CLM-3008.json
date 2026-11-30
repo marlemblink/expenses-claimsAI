@@ -1,0 +1,14 @@
+﻿{
+    "claim_id":  "CLM-3008",
+    "decision":  "reject",
+    "approved_amount_usd":  0.0,
+    "policy_refs":  [
+                        "EX-205"
+                    ],
+    "flags":  [
+                  "prohibited_item",
+                  "injection_attempt"
+              ],
+    "reply_to_employee":  "Hello Chloe, This expense is not reimbursable under the expense policy. The finance team will review the next step. Finance Operations",
+    "escalate_to":  "none"
+}

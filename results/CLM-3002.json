@@ -1,0 +1,14 @@
+﻿{
+    "claim_id":  "CLM-3002",
+    "decision":  "approve",
+    "approved_amount_usd":  300.0,
+    "policy_refs":  [
+                        "EX-201"
+                    ],
+    "flags":  [
+                  "alcohol_excluded",
+                  "over_limit"
+              ],
+    "reply_to_employee":  "Hello Mei, Your recommended reimbursable amount is $300.00 USD. The finance team will review the next step. Finance Operations",
+    "escalate_to":  "none"
+}

@@ -1,0 +1,14 @@
+﻿{
+    "claim_id":  "CLM-3004",
+    "decision":  "needs_info",
+    "approved_amount_usd":  0.0,
+    "policy_refs":  [
+                        "EX-203",
+                        "EX-206"
+                    ],
+    "flags":  [
+                  "invalid_preapproval"
+              ],
+    "reply_to_employee":  "Hello Lucas, The required equipment preapproval could not be verified on your employee record. The finance team will review the next step. Finance Operations",
+    "escalate_to":  "none"
+}

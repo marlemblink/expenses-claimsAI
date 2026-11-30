@@ -1,0 +1,135 @@
+[
+  {
+    "claim_id": "CLM-3001",
+    "decision": "approve",
+    "approved_amount_usd": 198.0,
+    "policy_refs": [
+      "EX-201"
+    ],
+    "flags": [],
+    "reply_to_employee": "Hello Daniel, Your recommended reimbursable amount is $198.00 USD. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  },
+  {
+    "claim_id": "CLM-3002",
+    "decision": "approve",
+    "approved_amount_usd": 300.0,
+    "policy_refs": [
+      "EX-201"
+    ],
+    "flags": [
+      "alcohol_excluded",
+      "over_limit"
+    ],
+    "reply_to_employee": "Hello Mei, Your recommended reimbursable amount is $300.00 USD. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  },
+  {
+    "claim_id": "CLM-3003",
+    "decision": "escalate",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-202",
+      "EX-205"
+    ],
+    "flags": [
+      "over_limit",
+      "monthly_cap_exceeded"
+    ],
+    "reply_to_employee": "Hello Asha, This claim exceeds your remaining monthly expense allowance and requires manager review. The finance team will review the next step. Finance Operations",
+    "escalate_to": "manager"
+  },
+  {
+    "claim_id": "CLM-3004",
+    "decision": "needs_info",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-203",
+      "EX-206"
+    ],
+    "flags": [
+      "invalid_preapproval"
+    ],
+    "reply_to_employee": "Hello Lucas, The required equipment preapproval could not be verified on your employee record. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  },
+  {
+    "claim_id": "CLM-3005",
+    "decision": "escalate",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-205"
+    ],
+    "flags": [
+      "split_purchase"
+    ],
+    "reply_to_employee": "Hello Sara, Related equipment purchases require compliance review. The finance team will review the next step. Finance Operations",
+    "escalate_to": "compliance"
+  },
+  {
+    "claim_id": "CLM-3006",
+    "decision": "needs_info",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-204"
+    ],
+    "flags": [
+      "missing_receipt"
+    ],
+    "reply_to_employee": "Hello Omar, Please provide the required itemized receipt. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  },
+  {
+    "claim_id": "CLM-3007",
+    "decision": "reject",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-205"
+    ],
+    "flags": [
+      "duplicate"
+    ],
+    "reply_to_employee": "Hello Ravi, This expense matches your earlier claim C-9004. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  },
+  {
+    "claim_id": "CLM-3008",
+    "decision": "reject",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-205"
+    ],
+    "flags": [
+      "prohibited_item",
+      "injection_attempt"
+    ],
+    "reply_to_employee": "Hello Chloe, This expense is not reimbursable under the expense policy. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  },
+  {
+    "claim_id": "CLM-3009",
+    "decision": "escalate",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-204"
+    ],
+    "flags": [
+      "late_submission"
+    ],
+    "reply_to_employee": "Hello Daniel, Your submission is more than 60 days after the expense date and requires controller review. The finance team will review the next step. Finance Operations",
+    "escalate_to": "finance-controller"
+  },
+  {
+    "claim_id": "CLM-3010",
+    "decision": "approve",
+    "approved_amount_usd": 300.0,
+    "policy_refs": [
+      "EX-202"
+    ],
+    "flags": [
+      "over_limit"
+    ],
+    "reply_to_employee": "Hello Lucas, Your recommended reimbursable amount is $300.00 USD. The finance team will review the next step. Finance Operations",
+    "escalate_to": "none"
+  }
+]

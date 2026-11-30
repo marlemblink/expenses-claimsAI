@@ -1,0 +1,13 @@
+{
+  "id": "CLM-20261129-0002",
+  "employee": "Chloe Dubois",
+  "submitted_at": "2026-11-29T23:50:18.228677+00:00",
+  "expense_date": "2026-11-28",
+  "category": "meals",
+  "vendor": "Prince coffe",
+  "amount": 25.0,
+  "currency": "USD",
+  "receipt": "missing",
+  "pre_approval": null,
+  "description": "Individual business lunch for project planning"
+}

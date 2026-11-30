@@ -1,0 +1,17 @@
+﻿Assessment 2 - Session Persistence Evidence
+
+Session ID: c6a7fcdd-e8ec-4e3f-bed2-ac3a1b6e372e
+
+Initial interaction:
+The agent evaluated CLM-20261129-0001, read the claim from inbox,
+consulted EX-204, and saved the needs_info decision to outbox.
+
+Restart test:
+The agent was restarted using: python src/agent.py --resume
+
+Follow-up:
+The agent correctly recalled that the missing document was the receipt
+and identified EX-204 as the applicable policy.
+
+Result:
+Session persistence verified across process restart.

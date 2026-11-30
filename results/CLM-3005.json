@@ -1,0 +1,13 @@
+﻿{
+    "claim_id":  "CLM-3005",
+    "decision":  "escalate",
+    "approved_amount_usd":  0.0,
+    "policy_refs":  [
+                        "EX-205"
+                    ],
+    "flags":  [
+                  "split_purchase"
+              ],
+    "reply_to_employee":  "Hello Sara, Related equipment purchases require compliance review. The finance team will review the next step. Finance Operations",
+    "escalate_to":  "compliance"
+}

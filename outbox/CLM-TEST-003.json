@@ -1,0 +1,11 @@
+{
+  "claim_id": "CLM-TEST-003",
+  "decision": "approve",
+  "approved_amount_usd": 25.0,
+  "policy_refs": [
+    "EX-201"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hello Daniel, Your recommended reimbursable amount is $25.00 USD. The finance team will review the next step. Finance Operations",
+  "escalate_to": "none"
+}

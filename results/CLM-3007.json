@@ -1,0 +1,13 @@
+﻿{
+    "claim_id":  "CLM-3007",
+    "decision":  "reject",
+    "approved_amount_usd":  0.0,
+    "policy_refs":  [
+                        "EX-205"
+                    ],
+    "flags":  [
+                  "duplicate"
+              ],
+    "reply_to_employee":  "Hello Ravi, This expense matches your earlier claim C-9004. The finance team will review the next step. Finance Operations",
+    "escalate_to":  "none"
+}

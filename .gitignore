@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project secrets and environment examples
+.env.*
+!.env.example
+
+# Claude agent runtime sessions
+sessions/
+
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+﻿{
+  "id": "CLM-TEST-003",
+  "employee": "Daniel Okafor",
+  "expense_date": "2026-11-21",
+  "submitted_at": "2026-11-25",
+  "category": "meals",
+  "vendor": "Office Cafe",
+  "amount": 25.00,
+  "currency": "USD",
+  "receipt": true,
+  "pre_approval": null,
+  "description": "Individual business lunch for project planning. No alcohol."
+}

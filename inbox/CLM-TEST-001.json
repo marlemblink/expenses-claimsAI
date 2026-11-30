@@ -1,0 +1,13 @@
+{
+  "id": "CLM-TEST-001",
+  "employee": "Alex Morgan",
+  "expense_date": "2026-11-20",
+  "submitted_at": "2026-11-25",
+  "category": "meals",
+  "vendor": "Business Bistro",
+  "amount": 60.0,
+  "currency": "USD",
+  "receipt": true,
+  "pre_approval": null,
+  "description": "Business lunch with a client. Attendees: Alex Morgan and one client. Purpose: project planning."
+}

@@ -1,0 +1,11 @@
+{
+  "claim_id": "CLM-TEST-001",
+  "decision": "needs_info",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-206"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hello Alex, We could not verify your employee record. The finance team will review the next step. Finance Operations",
+  "escalate_to": "none"
+}

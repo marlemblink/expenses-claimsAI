@@ -1,0 +1,13 @@
+{
+  "id": "CLM-20261129-0001",
+  "employee": "Daniel Okafor",
+  "submitted_at": "2026-11-29T22:53:16.869010+00:00",
+  "expense_date": "2026-11-20",
+  "category": "meals",
+  "vendor": "Office Cafe",
+  "amount": 25.0,
+  "currency": "USD",
+  "receipt": "missing",
+  "pre_approval": null,
+  "description": "Individual business lunch for project planning. No alcohol."
+}

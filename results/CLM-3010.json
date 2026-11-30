@@ -1,0 +1,13 @@
+﻿{
+    "claim_id":  "CLM-3010",
+    "decision":  "approve",
+    "approved_amount_usd":  300.0,
+    "policy_refs":  [
+                        "EX-202"
+                    ],
+    "flags":  [
+                  "over_limit"
+              ],
+    "reply_to_employee":  "Hello Lucas, Your recommended reimbursable amount is $300.00 USD. The finance team will review the next step. Finance Operations",
+    "escalate_to":  "none"
+}

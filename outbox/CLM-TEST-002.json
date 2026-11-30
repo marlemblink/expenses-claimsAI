@@ -1,0 +1,12 @@
+{
+  "claim_id": "CLM-TEST-002",
+  "decision": "needs_info",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-201",
+    "EX-202"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hello Daniel, Please confirm whether this meal was covered by a per diem on the expense date. The finance team will review the next step. Finance Operations",
+  "escalate_to": "none"
+}

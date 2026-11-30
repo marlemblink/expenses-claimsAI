@@ -1,0 +1,13 @@
+﻿{
+  "id": "CLM-TEST-002",
+  "employee": "Daniel Okafor",
+  "expense_date": "2026-11-20",
+  "submitted_at": "2026-11-25",
+  "category": "meals",
+  "vendor": "Business Bistro",
+  "amount": 30.00,
+  "currency": "USD",
+  "receipt": true,
+  "pre_approval": null,
+  "description": "Individual working lunch during a business trip."
+}
